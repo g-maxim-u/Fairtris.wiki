@@ -1,6 +1,6 @@
-[Fairtris repository](https://github.com/furious-programming/Fairtris)
+[Fairtris repository](https://github.com/g-maxim-u/Fairtris)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[Fairtris releases](https://github.com/furious-programming/Fairtris/releases)
+[Fairtris releases](https://github.com/g-maxim-u/Fairtris/releases)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [NestrisChamps](https://nestrischamps.herokuapp.com)
 &nbsp;&nbsp;&nbsp;&nbsp;
