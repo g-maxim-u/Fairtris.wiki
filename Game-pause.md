@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/game-pause.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/game-pause.png">
 
 When you pause the game, this screen will appear. This menu is not available during the match and its functionality is limited during qualifying. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key or <kbd>Start</kbd> button to choose the selected option.
 
