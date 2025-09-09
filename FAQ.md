@@ -22,7 +22,7 @@ Game settings are stored in the `settings.ini` file, while personal records are 
 
 **Fairtris** mainly targets 64-bit **Windows** systems, versions `Vista`, `7`, `8`, `8.1`, `10` and `11`. In the future, its clones for other platforms may appear — if someone decides to fork this repository and modify the game source code. Currently available releases:
 
-* **[Fairtris for Windows](https://github.com/furious-programming/fairtris)** by **[furious programming](https://github.com/furious-programming)**
+* **[Fairtris for Windows](https://github.com/g-maxim-u/fairtris)** by **[furious programming](https://github.com/g-maxim-u)**
 * **[Fairtris for Linux](https://github.com/chronoscz/fairtris)** by **[chronoscz](https://github.com/chronoscz)** (see also the **[snapcraft](https://snapcraft.io/fairtris)** release)
 * **[Fairtris for ArchLinux](https://aur.archlinux.org/packages/fairtris-git/)** by **[loooph](https://github.com/loooph)**
 
@@ -30,7 +30,7 @@ Game settings are stored in the `settings.ini` file, while personal records are 
 
 ## Does Fairtris comply with Nintendo Tetris®?
 
-The mechanics of controlling the pieces (for the most part), the gravity, scoring, coloring of the pieces, as well as the original random pieces generator have been reproduced with high care and accuracy. The difference from the original is the basic implementation of **wall kick**, **hard-drop** and **multi-spawn soft-drop**, as well as an enriched **[DAS](https://www.youtube.com/watch?v=JeccfAI_ujo)** and added spin buffering support (similar to buffering tucks). This is the default behavior, but if you want the game mechanics to follow the original, you can change the controls in the **[game settings](https://github.com/furious-programming/fairtris/wiki/game-options)** screen.
+The mechanics of controlling the pieces (for the most part), the gravity, scoring, coloring of the pieces, as well as the original random pieces generator have been reproduced with high care and accuracy. The difference from the original is the basic implementation of **wall kick**, **hard-drop** and **multi-spawn soft-drop**, as well as an enriched **[DAS](https://www.youtube.com/watch?v=JeccfAI_ujo)** and added spin buffering support (similar to buffering tucks). This is the default behavior, but if you want the game mechanics to follow the original, you can change the controls in the **[game settings](https://github.com/g-maxim-u/fairtris/wiki/game-options)** screen.
 
 So if you choose the classic controls and RNG, **Fairtris** will perform almost identical to the original **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))** for the **[NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** console. Additionally, you can also choose a classic theme so that the **Fairtris** not only works identically, but also looks like the original. This makes it possible to use it instead of emulators.
 
@@ -52,12 +52,12 @@ Yes you can! For this purpose, the **[Classic](game-options)** theme has been im
 
 ## Do Fairtris records count in the Nintendo Tetris® global stats?
 
-No, and never will. **Fairtris** is not an emulator and therefore is not considered a "different distribution" of the original version for Nintendo consoles. Despite the fact that the mechanics are faithfully reproduced and the classic **[RNG](https://github.com/furious-programming/Fairtris/wiki/rng-algorithms#classic)** and controls are available, it is now treated as a separate game.
+No, and never will. **Fairtris** is not an emulator and therefore is not considered a "different distribution" of the original version for Nintendo consoles. Despite the fact that the mechanics are faithfully reproduced and the classic **[RNG](https://github.com/g-maxim-u/Fairtris/wiki/rng-algorithms#classic)** and controls are available, it is now treated as a separate game.
 
 &nbsp;
 
 ## Can I copy this project and develop my own Fairtris version?
 
-Of course, this is why the sources of this project are publicly available and copylefted — you can do whatever you want according to the **[license terms](https://github.com/furious-programming/Fairtris/blob/master/LICENSE)**. If you want to clone this project and adapt it to another platform, go ahead.
+Of course, this is why the sources of this project are publicly available and copylefted — you can do whatever you want according to the **[license terms](https://github.com/g-maxim-u/Fairtris/blob/master/LICENSE)**. If you want to clone this project and adapt it to another platform, go ahead.
 
 However, if you want to heavily modify it and create something completely different, please don't use the **“Fairtris”** name for your game clone, but make up your own — this will make it easier for people to distinguish between these projects.
