@@ -1,4 +1,4 @@
-After extracting the game files from the **[release archive](https://github.com/g-maxim-u/Fairtris/releases/download/v3.0.0.4/Fairtris_3.0_release.zip)**, run the `fairtris.exe` file. For the first time, the game starts in the exclusive video mode on the main screen and with the current resolution of that screen, maintaining the appropriate aspect ratio.
+After extracting the game files from the **[release archive](https://github.com/g-maxim-u/Fairtris/releases/tag/v3.0.0.4)**, run the `fairtris.exe` file. For the first time, the game starts in the exclusive video mode on the main screen and with the current resolution of that screen, maintaining the appropriate aspect ratio.
 
 Video mode is used by default because it provides the best rendering efficiency. If you prefer the game to be displayed in a small window or generally in windowed mode, so that you can conveniently switch between different applications, turn off video mode by pressing the <kbd>F11</kbd> key. But remember, the rendering performance in windowed mode is always lower.
 
