@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/game-modes.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/game-modes.png">
 
 Menu that allows you to choose the game mode. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate, the <kbd>Enter</kbd> key to choose the selected item or <kbd>Escape</kbd> to return to the **[Prime menu](prime-menu)**.
 
