@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/game-summary-marathon.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/game-summary-marathon.png">
 
 Screen with the basic statistics of the game played. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item. You can also use the <kbd>Escape</kbd> key to return to the settings menu of the active **[game mode](game-modes)**.
 
