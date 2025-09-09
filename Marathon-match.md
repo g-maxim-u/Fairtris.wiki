@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/marathon-match.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/marathon-match.png">
 
 Menu for setting up a marathon match. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate, <kbd>←</kbd> <kbd>→</kbd> keys to change the value of the selected item, the <kbd>Enter</kbd> key to choose the selected item and the <kbd>Escape</kbd> key to go back to the previous menu.
 
