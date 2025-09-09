@@ -1,7 +1,6 @@
-Welcome to the Fairtris wiki!
 Welcome to the **Fairtris** wiki.
 
-If you want to download the latest version of the game, go to the **[releases page](https://github.com/furious-programming/Fairtris/releases)**, where you will find both the release versions and the full source code for this project. To find out more about what it is and how it works, see the information below as well as the rest of the wiki pages.
+If you want to download the latest version of the game, go to the **[releases page](https://github.com/g-maxim-u/Fairtris/releases)**, where you will find both the release versions and the full source code for this project. To find out more about what it is and how it works, see the information below as well as the rest of the wiki pages.
 
 &nbsp;
 
@@ -50,7 +49,7 @@ If you are using **Free Pascal IDE** or regular text editor such as **Notepad++*
 
 **Fairtris** mainly targets 64-bit **Windows** systems, versions `Vista`, `7`, `8`, `8.1`, `10` and `11`. In the future, its clones for other platforms may appear — if someone decides to fork this repository and modify the game source code. Currently available releases:
 
-* **[Fairtris for Windows](https://github.com/furious-programming/fairtris)** by **[furious programming](https://github.com/furious-programming)**
+* **[Fairtris for Windows](https://github.com/g-maxim-u/fairtris)** by **[furious programming](https://github.com/g-maxim-u)**
 * **[Fairtris for Linux](https://github.com/chronoscz/fairtris)** by **[chronoscz](https://github.com/chronoscz)** (see also the **[snapcraft](https://snapcraft.io/fairtris)** release)
 * **[Fairtris for ArchLinux](https://aur.archlinux.org/packages/fairtris-git/)** by **[loooph](https://github.com/loooph)**
 
@@ -58,4 +57,4 @@ If you are using **Free Pascal IDE** or regular text editor such as **Notepad++*
 
 # License
 
-Information on the license can be found in the **[LICENSE](https://github.com/furious-programming/Fairtris/blob/master/LICENSE)** file. In general, this project is completely free, you can use it for whatever purpose you want, both the entire game and parts of it. So play, share, fork, modify — do what you want, I don't give a shit about it.
+Information on the license can be found in the **[LICENSE](https://github.com/g-maxim-u/Fairtris/blob/master/LICENSE)** file. In general, this project is completely free, you can use it for whatever purpose you want, both the entire game and parts of it. So play, share, fork, modify — do what you want, I don't give a shit about it.
