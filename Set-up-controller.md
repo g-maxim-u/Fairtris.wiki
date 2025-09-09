@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/set-up-controller.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/set-up-controller.png">
 
 The functionality of this menu is identical to the **[Set up keyboard](set-up-keyboard)** menu, except for mapping USB controllers. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item. You can also use the <kbd>Escape</kbd> key to go back to the **[Game options](game-options)** menu.
 
