@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/gameplay-speedrun.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/gameplay-speedrun.png">
 
 Use the <kbd>←</kbd> <kbd>→</kbd> buttons to shift the pieces — you can press them quickly or use the automatic shifting function called **[DAS](https://www.youtube.com/watch?v=JeccfAI_ujo)**. The charging time of the **DAS** and the speed of shifting depends on the selected **[region](game-regions)**. To rotate the pieces, use the <kbd>B</kbd> and <kbd>A</kbd> buttons (counterclockwise and clockwise respectively).
 
@@ -12,7 +12,7 @@ If you're playing a qualifier or a match, the next piece is always visible and i
 
 Depending on the selected theme, different information is displayed around the playing field. The `CLASSIC` skin is same as in the original game and displays only basic information, such as the score and cleared lines counters, the level number and distribution statistics of individual pieces. The next piece and the best result are also shown. This theme is intended mainly for competitive play with tools such as **[NestrisChamps](https://nestrischamps.herokuapp.com)** and **[MaxoutClub](https://maxoutclub.com)**.
 
-<img align="right" src="https://github.com/furious-programming/Fairtris/blob/master/blob/readme/scenes/modern/gameplay-speedrun-topout.png">
+<img align="right" src="https://github.com/g-maxim-u/Fairtris/blob/master/blob/readme/scenes/modern/gameplay-speedrun-topout.png">
 
 If you choose the `MODERN` theme, you will not only have access to more information, but also to a less bright, tiring and flashing interface. The modern interface doesn't have pieces statistics, but it additionally displays the number of lines burned from the previous tetris, the percentage of tetris in the total number of lines cleared, as well as the gain counter, which shows in real time how many points was added to the score counter. And in the lower left corner it displays a controller thumbnail with pressed buttons.
 
